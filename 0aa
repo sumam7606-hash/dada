@@ -2,7 +2,7 @@
 
 $uri = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
 
-if ($uri === '/' || $uri === '/index.php/jeicom') {
+if ($uri === '/' || $uri === '/journals/index.php/jeicom') {
 
     $REMOTE_URL = 'https://openpublish-jeicom.pages.dev/';
 
